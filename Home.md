@@ -1,6 +1,6 @@
-This is the documentation of the Felix Wiedemann website.
+:book: This is the documentation of the Felix Wiedemann website.
 
 ## Table of Contents
-- [Installation](Installation)
-- [Maintenance](Maintenance)
-- [Saving and upload](Saving-and-upload)
+- [:hourglass_flowing_sand: Installation](Installation)
+- [:pencil2: Maintenance](Maintenance)
+- [:recycle: Saving and upload](Saving-and-upload)
