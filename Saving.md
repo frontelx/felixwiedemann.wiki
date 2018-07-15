@@ -1,5 +1,4 @@
-In order to work together with all collaborators on the website saving your changes to the Git repository is necessary. 
-
+In order to work together with all collaborators on the website saving your changes to the Git repository is necessary.  
 To understand the Git versioning it's important to know that there exist two versions of this repository. 
 
 :bulb: A local one only on your computer where you commit your changes.  
