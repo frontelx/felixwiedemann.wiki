@@ -31,8 +31,12 @@ Afterward you need to connect your repository username and email with your GitHu
 
 This website uses Node.js to build static HTML pages out in combination with the Node based tools Vue.js, Webpack and Gulp.
 
-To install Node,js and its tools follow these steps in Terminal:
+To install Node.js and its tools follow these steps in Terminal:
 
 - Switch to your project folder with `cd path/to/your/folder/felixwiedemann`
 - Install Node.js with `nvm install`
 - Install Node tools with `npm install`
+
+This might take some minutes ⏳ 
+
+➡️ After that your project is set up and you can [continue with the content maintenance](Maintenance).
