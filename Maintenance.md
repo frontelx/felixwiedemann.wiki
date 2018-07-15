@@ -54,4 +54,4 @@ Open the project's subfolder `content` in Finder where you can maintain the foll
     
 Once you have edited content you can preview it by reloading the browser window.
 
-➡️ Once you finished your changes you need to [save them via Git versioning](Saving).
+➡️ Now you need to [save your changes via Git versioning](Saving).
