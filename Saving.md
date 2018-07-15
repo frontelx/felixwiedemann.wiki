@@ -5,8 +5,6 @@ To understand the Git versioning it's important to know that there exist two ver
 :bulb: A local one only on your computer where you commit your changes.  
 :bulb: And a remote repository which is shared by all collaborators where the local commits are pushed to.
 
-## Saving
-
 Follow these steps in the following order to save your changes:
 
 - Open Terminal app
