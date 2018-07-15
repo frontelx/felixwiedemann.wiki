@@ -21,7 +21,4 @@ Follow these steps in the following order to save your changes:
 
 That's it - your changes are saved :clap:
 
-You can continue with uploading your changes to the web server.
-
-## Upload
-:construction: coming soon
+➡️ You can continue with [uploading your changes to the web server](Upload).
