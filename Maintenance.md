@@ -50,7 +50,7 @@ Open the project's subfolder `content` in Finder where you can maintain the foll
     - Items of the site navigation
     - Note: adding new items is not possible without code changes
 - **title.json**
-    - Text of the name, title, title addition and navigation label and SEO description of the website
+    - Text of the name, title, title addition, navigation label and SEO description of the website
     
 Once you have edited content you can preview it by reloading the browser window.
 
