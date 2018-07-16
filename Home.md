@@ -1,7 +1,14 @@
-:book: This is the documentation for the content maintenance of the Felix Wiedemann website.
+This is the documentation for the content maintenance of the Felix Wiedemann website.
 
 ## Table of Contents
-- [:hourglass_flowing_sand: Installation](Installation)
-- [:pencil2: Maintenance](Maintenance)
-- [ :recycle: Saving](Saving)
-- [🌎 Upload](Upload) 
+- [Installation](Installation)
+- [Maintenance](Maintenance)
+- [Saving](Saving)
+- [Upload](Upload) 
+
+For further questions please contact the website admins.
+
+## Website admins
+
+[Simon Koch](https://github.com/agorilla)  
+[Cristina Coves Mora](https://github.com/CrisCoves)
