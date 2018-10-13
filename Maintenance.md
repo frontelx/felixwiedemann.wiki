@@ -49,6 +49,8 @@ Open the project's subfolder `content` in Finder where you can maintain the foll
 - **navigation.json**
     - Items of the site navigation
     - Note: adding new items is not possible without code changes
+- **settings.json**
+    - Adjustments such as lazyloading threshold customization (at value 800 on desktop around 3 images are preloaded)
 - **title.json**
     - Text of the name, title, title addition, navigation label and SEO description of the website
     
