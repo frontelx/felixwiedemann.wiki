@@ -20,7 +20,7 @@ Next follow the steps to setup the repository on your computer:
 - Open Terminal app
 - Change the current working directory to the location where you want the cloned directory to be made
     - `cd path/to/your/folder` and press enter
-- Copy/paste `git clone https://github.com/elcheio/felixwiedemann.git` and press enter
+- Copy/paste `git clone https://github.com/frontelx/felixwiedemann.git` and press enter
 - The repository will be copied into `path/to/your/folder/felixwiedemann`
 
 Afterward you need to connect your repository username and email with your GitHub account via Terminal:
