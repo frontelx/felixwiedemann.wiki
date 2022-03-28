@@ -34,9 +34,9 @@ This website uses Node.js to build static HTML pages out in combination with the
 To install Node.js and its tools follow these steps in Terminal:
 
 - Switch to your project folder with `cd path/to/your/folder/felixwiedemann`
-- Install Node.js with 
-`nvm install 8.9.4
-nvm use 8.9.4
+- Install Node.js with  
+`nvm install 8.9.4  
+nvm use 8.9.4  
 nvm alias default 8.9.4`
 - Install Node tools with `npm install`
 
